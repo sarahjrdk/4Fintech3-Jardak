@@ -18,7 +18,7 @@ services:
       retries: 10
 
   backend:
-    image: devops-backend:1.0.0
+    image: jardaksarah_4fintech3_gestiondesprojets:1.0.0
     build: ./backend
     container_name: gestion-backend
     ports:
