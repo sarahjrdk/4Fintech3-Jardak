@@ -227,3 +227,6 @@ pipeline {
 ## 👤 Auteur
 
 **ESPRIT — UP ASI**  
+## Documentation DevOps
+
+[Consulter la documentation CI/CD et Monitoring](README-DEVOPS.md)
